@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T10:26:01.326Z",
+ "updated": "2026-12-02T17:16:41.932Z",
  "days": [
+  {
+   "date": "2026-12-03",
+   "forecast": true,
+   "actual": false
+  },
+  {
+   "date": "2026-12-02",
+   "forecast": false,
+   "actual": true
+  },
   {
    "date": "2026-12-01",
    "forecast": true,
